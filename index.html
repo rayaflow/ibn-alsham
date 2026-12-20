@@ -575,7 +575,7 @@ var MENU = {"brand": {"name": "ابن الشام", "title": "مطعم ابن ا�
     var isOffer = (item.tags || []).indexOf("offer") > -1;
     var big = !!opts.big;
     var addBtn = '<button class="add' + (hasV ? " has-variants" : "") + '" type="button" data-add="' + item.id +
-      '" aria-label="' + esc("أضف " + item.name + " للسلة") + '">＋</button>";
+      '" aria-label="' + esc("أضف " + item.name + " للسلة") + '">＋</button>';
     if (big) {
       return '<article class="card big' + (isOffer ? " offer" : "") + '" data-id="' + item.id + '">' +
         '<div class="card-media">' + mediaHTML(item, opts.eager) + flag(item) + addBtn + "</div>" +
