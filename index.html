@@ -482,7 +482,7 @@ var MENU = {"brand": {"name": "ابن الشام", "title": "مطعم ابن ا�
   }
   function money(n) {
     var v = Math.round(Number(n) || 0);
-    return v.toLocaleString("en-US") + " ج.م";
+    return arNum(v.toLocaleString("en-US")) + " ج.م";
   }
   function byId(id) {
     var i;
