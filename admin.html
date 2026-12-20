@@ -135,7 +135,7 @@ button{font:inherit;font-weight:700;border:0;border-radius:12px;min-height:46px;
   function baseUrl(){return (CFG&&CFG.tables&&CFG.tables.qrBase)||location.origin+location.pathname.replace(/admin\.html$/,"")}
 
   function load(){
-    fetch("data/config.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){
+    fetch("config.json",{cache:"no-store"}).then(function(r){return r.json()}).then(function(c){
       CFG=c;
       var draft=localStorage.getItem(DRAFT_KEY);
       if(draft){try{CFG=JSON.parse(draft);toast("فيه تعديلات محفوظة محليًا")}catch(e){}}
